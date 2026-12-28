@@ -5,7 +5,7 @@ thick black borders on hard offset shadows, lime / pink / pale-blue accents.
 Plain HTML, CSS and JavaScript — no build step, no framework.
 
 ```
-portfolio/
+myportfolio/
 ├── index.html              the whole page
 ├── assets/
 │   ├── css/style.css       design tokens at the top, then sections in page order
@@ -76,7 +76,7 @@ then visit <http://localhost:8000>.
 
 ## Publishing on GitHub Pages
 
-Served from this repository at <https://sbjoachim.github.io/portfolio/>.
+Served from this repository at <https://sbjoachim.github.io/myportfolio/>.
 
 Turn it on once: **Settings → Pages → Source: Deploy from a branch →
 `main` / `/ (root)`**. After that, every push to `main` rebuilds the site in a
