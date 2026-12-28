@@ -5,7 +5,7 @@ thick black borders on hard offset shadows, lime / pink / pale-blue accents.
 Plain HTML, CSS and JavaScript — no build step, no framework.
 
 ```
-sbjoachim.github.io/
+portfolio/
 ├── index.html              the whole page
 ├── assets/
 │   ├── css/style.css       design tokens at the top, then sections in page order
@@ -76,15 +76,21 @@ then visit <http://localhost:8000>.
 
 ## Publishing on GitHub Pages
 
-This repository is a GitHub *user site*: anything on the default branch is
-served at <https://sbjoachim.github.io>. Push to `main` and the site rebuilds
-in a minute or two.
+Served from this repository at <https://sbjoachim.github.io/portfolio/>.
+
+Turn it on once: **Settings → Pages → Source: Deploy from a branch →
+`main` / `/ (root)`**. After that, every push to `main` rebuilds the site in a
+minute or two.
 
 ```
 git add -A
 git commit -m "Update portfolio"
 git push
 ```
+
+To serve it at <https://sbjoachim.github.io> instead, rename this repository to
+`sbjoachim.github.io` — GitHub treats that name as a user site and publishes it
+from the root with no Pages setting to change.
 
 ## Accessibility and motion
 
